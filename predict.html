@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Disease Prediction</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+<div class="container">
+
+<a class="navbar-brand" href="/">Disease Predictor</a>
+
+<div class="navbar-nav ms-auto">
+<a class="nav-link" href="/">Home</a>
+<a class="nav-link active" href="/predict">Predict</a>
+<a class="nav-link" href="/about">About</a>
+<a class="nav-link" href="/contact">Contact</a>
+</div>
+
+</div>
+</nav>
+
+<section class="container py-5">
+
+<div class="row">
+
+<div class="col-lg-7">
+
+<div class="card shadow p-4">
+
+<h2 class="text-center text-primary mb-4">
+Disease Prediction Form
+</h2>
+
+<form action="/predict" method="POST">
+
+<div class="row">
+
+<div class="col-md-6 mb-3">
+<label>Age</label>
+<input type="number" name="Age" class="form-control" required>
+</div>
+
+<div class="col-md-6 mb-3">
+    <label>Alcohol</label>
+    <select class="form-select" name="Alcohol">
+        <option value="Yes">Yes</option>
+        <option value="No">No</option>
+    </select>
+</div>
+
+<div class="col-md-6 mb-3">
+    <label>Family History</label>
+    <select class="form-select" name="FamilyHistory">
+        <option value="Yes">Yes</option>
+        <option value="No">No</option>
+    </select>
+</div>
+
+<div class="col-md-6 mb-3">
+<label>Gender</label>
+<select class="form-select" name="Gender">
+<option value="Male">Male</option>
+<option value="Female">Female</option>
+</select>
+</div>
+
+<div class="col-md-6 mb-3">
+<label>Blood Pressure</label>
+<input type="number" name="BloodPressure" class="form-control">
+</div>
+
+<div class="col-md-6 mb-3">
+<label>Heart Rate</label>
+<input type="number" name="HeartRate" class="form-control">
+</div>
+
+<div class="col-md-6 mb-3">
+<label>Cholesterol</label>
+<input type="number" name="Cholesterol" class="form-control">
+</div>
+
+<div class="col-md-6 mb-3">
+<label>BMI</label>
+<input type="number" step="0.1" name="BMI" class="form-control">
+</div>
+
+<div class="col-md-6 mb-3">
+<label>Smoking</label>
+<select class="form-select" name="Smoking">
+
+<option value="Yes">Yes</option>
+<option value="No">No</option>
+
+</select>
+</div>
+
+<div class="col-md-6 mb-3">
+<label>Physical Activity</label>
+
+<select class="form-select" name="PhysicalActivity">
+
+<option>Low</option>
+<option>Medium</option>
+<option>High</option>
+
+</select>
+
+  <div class="form-select">
+                <label>Glucose Level</label>
+                <input type="number" name="GlucoseLevel" class="form-control" required>
+            </div>
+
+</div>
+
+
+</div>
+
+<div class="text-center">
+
+<button class="btn btn-primary btn-lg">
+
+Predict Disease
+
+</button>
+
+</div>
+
+</form>
+
+</div>
+
+</div>
+
+<div class="col-lg-5">
+
+<img src="https://static.vecteezy.com/system/resources/thumbnails/057/714/269/small/doctor-diagnosing-patient-with-stethoscope-in-futuristic-environment-free-photo.jpeg"
+class="img-fluid rounded shadow border border-primary" >
+
+<div class="card mt-4 shadow">
+
+<div class="card-body">
+
+<h4 class="text-primary">
+Instructions
+</h4>
+
+<ul>
+
+<li>Fill all patient details.</li>
+<li>Click Predict Disease.</li>
+<li>Result appears instantly.</li>
+<li>Model uses Machine Learning.</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<footer class="bg-dark text-white text-center py-3">
+
+© 2026 Medical Disease Prediction System
+
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

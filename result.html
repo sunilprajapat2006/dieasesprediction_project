@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prediction Result</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#f2f7ff;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+        }
+
+        .container{
+            width:500px;
+            background:#fff;
+            padding:40px;
+            border-radius:12px;
+            box-shadow:0 0 20px rgba(0,0,0,.15);
+            text-align:center;
+        }
+
+        h1{
+            color:#0d6efd;
+            margin-bottom:20px;
+        }
+
+        .result{
+            font-size:28px;
+            color:green;
+            font-weight:bold;
+            margin:20px 0;
+        }
+
+        p{
+            font-size:18px;
+            color:#555;
+        }
+
+        .btn{
+            display:inline-block;
+            margin-top:30px;
+            padding:12px 25px;
+            background:#0d6efd;
+            color:#fff;
+            text-decoration:none;
+            border-radius:8px;
+            transition:.3s;
+        }
+
+        .btn:hover{
+            background:#084298;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Disease Prediction Result</h1>
+
+    <p>The predicted disease is:</p>
+
+    <div class="result">
+        {{ prediction }}
+    </div>
+
+    <a href="/" class="btn">Predict Again</a>
+
+{% if prediction %}
+<div class="result">
+
+    <h2>Prediction Result</h2>
+
+<h1>{{ prediction }}</h1>
+
+</div>
+
+{% endif %}
+
+</div>
+
+</body>
+</html>
